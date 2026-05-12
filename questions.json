@@ -1,0 +1,35 @@
+{
+  "heading": "G10How To Write An Email(Writing)",
+  "topics": [
+    {
+      "heading": "How To Write An Email(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “accoutrements,” which means - Additional items of equipment or dress, often accessories that go along with a particular activity or role.",
+          "text_area": "",
+          "answer": ["The explorer’s accoutrements included a compass, a weathered map, and a sturdy walking stick."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Vespertine,” which means - Relating to the evening; occurring or active during the evening hours.",
+          "text_area": "",
+          "answer": ["The vespertine hush of twilight settled over the village, as lamps flickered to life one by one."]
+        },
+       
+        {
+          "questionNo": 3,
+          "type": "long",
+          "question": "<b>Write an informal email to your friend, asking them to forward the homework assignment they received in school.</b> (Include any necessary details)<br>(Word limit - 50-70)",
+
+          "text_area": "",
+          "answer": [""]
+        }
+
+
+      ]
+    }
+  ]
+}
